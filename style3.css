@@ -77,7 +77,9 @@ img {
 
 .foto-prrofil {
     display: inline-block; 
-    margin-bottom: 10px; 
+    margin-bottom: 10px;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 .judul-seksi {
@@ -203,3 +205,4 @@ img {
     .galeri-video { grid-template-columns: 1fr; }
     .kartu .video-wrap { height: 220px; }
 }
+
